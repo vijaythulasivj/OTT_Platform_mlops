@@ -1,0 +1,11 @@
+user_id,movie_id,genre,watch_time,rating,device,language,subscription_type,watch_day,liked
+U1001,M101,Action,120,5,Mobile,English,Premium,Monday,1
+U1002,M102,Comedy,45,2,TV,Tamil,Basic,Tuesday,0
+U1003,M103,Drama,98,4,Laptop,Hindi,Premium,Wednesday,1
+U1004,M104,Thriller,60,3,Tablet,English,Standard,Thursday,0
+U1005,M105,Romance,140,5,TV,Telugu,Premium,Friday,1
+U1006,M106,Comedy,30,1,Mobile,Tamil,Basic,Saturday,0
+U1007,M107,Action,110,5,Laptop,English,Premium,Sunday,1
+U1008,M108,Horror,75,3,TV,Hindi,Standard,Monday,0
+U1009,M109,Sci-Fi,125,5,Mobile,English,Premium,Tuesday,1
+U1010,M110,Drama,85,4,Tablet,Tamil,Standard,Wednesday,1
